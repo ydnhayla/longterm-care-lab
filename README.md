@@ -19,7 +19,7 @@
 
 ## 개발
 ```bash
-python3 tests/run.py          # 계산 엔진 테스트(quickjs, 27개)
+python3 tests/run.py          # 계산 엔진 테스트(quickjs, 28개)
 LD_LIBRARY_PATH=/workspace/local-libs/usr/lib/x86_64-linux-gnu:/workspace/local-libs/lib/x86_64-linux-gnu \
   python3 tools/test-site.py  # Playwright 실브라우저 QA(95개)
 python3 tools/make_images.py  # 파비콘·OG 이미지 재생성
