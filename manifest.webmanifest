@@ -1,0 +1,17 @@
+{
+  "name": "부모님 장기요양·간병비 본인부담 계산소",
+  "short_name": "장기요양 계산소",
+  "description": "2026년 등급별 월 한도액·본인부담·시설 수가·복지용구 한도를 계산하는 무료 도구",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "/longterm-care-lab/",
+  "scope": "/longterm-care-lab/",
+  "display": "standalone",
+  "background_color": "#f7f1e3",
+  "theme_color": "#2a585c",
+  "icons": [
+    { "src": "assets/img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
